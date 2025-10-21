@@ -1,0 +1,5 @@
+{
+  "name": "LakbayAble",
+  "description": "An AI-powered web application to find and share accessibility information for places, empowering persons with disabilities (PWDs). Users can upload photos of locations, and our AI analyzes them for accessibility features like ramps, wide doorways, and more.",
+  "requestFramePermissions": []
+}
